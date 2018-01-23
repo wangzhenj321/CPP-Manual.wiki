@@ -34,6 +34,6 @@ If you are creating a library with no Windows dependencies, you can easily comme
 
 ## References
 
-1. [What's the use for “stdafx.h” in Visual Studio?](https://stackoverflow.com/questions/4726155/whats-the-use-for-stdafx-h-in-visual-studio
+1. [What's the use for “stdafx.h” in Visual Studio?](https://stackoverflow.com/questions/4726155/whats-the-use-for-stdafx-h-in-visual-studio)
 
 2. [stdafx.h和targetver.h的作用](http://blog.csdn.net/google0802/article/details/9034085)
